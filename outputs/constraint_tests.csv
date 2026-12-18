@@ -1,0 +1,6 @@
+test,result
+unknown_plan,passed
+duplicate_subscriber,passed
+duplicate_phone,passed
+null_name,passed
+unknown_subscriber_ticket,passed
